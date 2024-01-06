@@ -1,3 +1,5 @@
+Here is a short document of the visualizer module
+```python
 class Visualizer:
     """
     A class used to convert the TF-IDF and Cosine Similarity data structure into a visualizable format.
@@ -31,3 +33,4 @@ class Visualizer:
     plot_clusters(self)
         Plotting all of the data clustered and visualizable
     """
+```
