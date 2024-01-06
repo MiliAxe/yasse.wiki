@@ -16,14 +16,14 @@ This module is responsible for extracting all the information needed from the ra
 ## [searchengine.py](https://github.com/MiliAxe/yasse/wiki/searchengine.py)
 This module is responsible for doing the required calculations for finding the most relevant sentences and documents.
 
+## [visualizer.py](https://github.com/MiliAxe/yasse/wiki/visualizer.py)
+This module is responsible for converting data to a visualizable format and plotting the converted format.
+
 ## argparser.py
 This modules is responsible for defining the required CLI arguments for the program.
 
 ## jsonparser.py
 This module is responsible for extracting the needed information for the test cases in the JSON file provided in the project.
-
-## visualizer.py
-This module is responsible for converting data to a visualizable format and plotting the converted format.
 
 ## main.py
 This module does the necessary communication between modules to give the output needed.
