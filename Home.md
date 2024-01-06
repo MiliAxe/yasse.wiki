@@ -22,5 +22,9 @@ This modules is responsible for defining the required CLI arguments for the prog
 ## jsonparser.py
 This module is responsible for extracting the needed information for the test cases in the JSON file provided in the project.
 
+## visualizer.py
+This module is responsible for converting data to a visualizable format and plotting the converted format.
+
 ## main.py
 This module does the necessary communication between modules to give the output needed.
+
